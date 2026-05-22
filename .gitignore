@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+desktop.ini
+
+# Local dataset and downloaded archives
+data/
+
+# Training outputs
+runs/
+figures/*
+!figures/.gitkeep
+results/*
+!results/.gitkeep
+
+# Optional large artifacts
+*.pt
+*.pth
+*.npy
+*.npz

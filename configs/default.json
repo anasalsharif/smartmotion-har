@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "batch_size": 64,
+  "epochs": 25,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "patience": 8,
+  "grad_clip": 1.0,
+  "noise_std": 0.05,
+  "recon_weight": 0.3,
+  "val_ratio": 0.2,
+  "num_workers": 0,
+  "dropout": 0.25,
+  "gru_hidden": 64,
+  "mode": "full"
+}
