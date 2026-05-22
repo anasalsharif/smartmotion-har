@@ -15,10 +15,10 @@ instead of the precomputed feature vector so the CNN and recurrent blocks can wo
 
 ## Why this repo exists
 
-- reproducible code and report
+- reproducible code and writeup
 - a hybrid model that combines convolution, recurrence, and autoencoding
 - ablation support for comparing variants
-- a detailed report in `reports/`
+- a detailed writeup in `reports/`
 
 ## Main files
 
@@ -66,7 +66,7 @@ python scripts/evaluate.py --checkpoint runs/full/checkpoints/best.pt
 
 Each run saves metrics, confusion matrices, training curves, and the best checkpoint under `runs/`.
 
-## Report
+## Writeup
 
 The detailed explanation, results, and ablations are in
 [reports/final_report.docx](reports/final_report.docx) and [reports/final_report.pdf](reports/final_report.pdf).
