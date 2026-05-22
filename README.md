@@ -65,8 +65,3 @@ python scripts/evaluate.py --checkpoint runs/full/checkpoints/best.pt
 ## Output
 
 Each run saves metrics, confusion matrices, training curves, and the best checkpoint under `runs/`.
-
-## Writeup
-
-The detailed explanation, results, and ablations are in
-[reports/final_report.docx](reports/final_report.docx) and [reports/final_report.pdf](reports/final_report.pdf).
