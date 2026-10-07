@@ -32,6 +32,8 @@ instead of the precomputed feature vector so the CNN and recurrent blocks can wo
 
 ## Quick start
 
+Run the following commands from the repository root.
+
 Install dependencies:
 
 ```bash
@@ -43,6 +45,10 @@ Prepare the dataset:
 ```bash
 python scripts/prepare_data.py
 ```
+
+The preparation script downloads and extracts the dataset into `data/`. To use a
+manually downloaded copy, extract it to `data/UCI HAR Dataset/` with its `train/`
+and `test/` folders intact; the script reuses that directory when it already exists.
 
 Train the full model:
 
