@@ -68,6 +68,10 @@ Evaluate a checkpoint:
 python scripts/evaluate.py --checkpoint runs/full/checkpoints/best.pt
 ```
 
+Evaluation writes `metrics.json`, `classification_report.csv`, and confusion
+matrices (`.npy` and `.png`) to `runs/eval/`. Use `--output-dir` to choose another
+destination.
+
 ## Output
 
 Each run saves metrics, confusion matrices, training curves, and the best checkpoint under `runs/`.
